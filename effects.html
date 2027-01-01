@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Effects: OpenTracker</title>
+<meta name="description" content="The effects of OpenTracker 3.0: six on the whole mix, eleven synth inserts on each synth slot, and the same inserts in the Sample Editor. With sound examples.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0e0e10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f3f0e8" media="(prefers-color-scheme: light)">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;family=Syne:wght@600;700;800&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/v3.css">
+</head>
+<body>
+<!-- GEN:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html" aria-label="OpenTracker home"><svg class="logo" width="26" height="26" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><rect x="0" y="0" width="11" height="11" rx="2" class="l1"/><rect x="15" y="0" width="11" height="11" rx="2" class="l0"/><rect x="0" y="15" width="11" height="11" rx="2" class="l0"/><rect x="15" y="15" width="11" height="11" rx="2" class="l1"/></svg><span>OpenTracker</span></a>
+    <nav class="nav" aria-label="Main"><ul><li><a href="2x.html">2.x</a></li><li><a href="images.html">Flavours</a></li><li><a href="modules.html">Modules</a></li><li><a href="effects.html" aria-current="page">Effects</a></li><li><a href="downloads.html">Downloads</a></li></ul></nav>
+  </div>
+</header>
+<!-- /GEN:header -->
+
+<main id="main" class="v3">
+
+  <section class="hero3" aria-labelledby="fx-h">
+    <div class="wrap">
+      <div class="top"><span>OpenTracker 3.0</span><span>effects</span><span>preview 5 &middot; Full image</span></div>
+      <h1 id="fx-h">Shape every<br><em>sound.</em></h1>
+      <p class="lead3">Six effects on <strong>the whole mix</strong>, eleven on <strong>each synth slot</strong>, and the
+      same eleven in the <strong>Sample Editor</strong> to print onto a sample. With sound examples.</p>
+      <nav class="toc" aria-label="On this page"><ul><li><a href="#mix">On the whole mix</a></li><li><a href="#inserts">On each synth slot</a></li><li><a href="#editor">In the Sample Editor</a></li><li><a href="#get">Get it</a></li></ul></nav>
+    </div>
+  </section>
+
+  <!-- Master effects -->
+  <section id="mix" aria-labelledby="mix-h">
+    <div class="wrap">
+      <p class="label"><b>01</b> Master</p>
+      <div class="shead">
+        <h2 id="mix-h">On the whole mix.</h2>
+        <p><kbd>Shift</kbd> + <kbd>Master</kbd> opens the FX bank: every master effect in the order the mix runs
+        through them. <kbd>F1</kbd> turns one on or off, <kbd>F2</kbd> opens its settings. Card effects load while
+        they are on; Echo&rsquo;s delay line takes 48&nbsp;KB of the sample memory while it is loaded.</p>
+      </div>
+      <div class="fx3">
+        <article><div class="no meta mono">DIRT</div><h3>Dirt</h3><p>Drive and bitcrush: Soft, Hard, Fold and Asym, bits, rate, tone and mix.</p><div class="foot"><span class="chip3 in">built in</span></div></article>
+        <article><div class="no meta mono">LOFI</div><h3>LoFi</h3><p>The mix through a small chip&rsquo;s output: bits, rate, ladder, speaker, mono and mix.</p><div class="foot"><span class="chip3 card">card &middot; 5.1 KB</span></div></article>
+        <article><div class="no meta mono">CHOR</div><h3>Chorus</h3><p>Stereo chorus: rate, depth, width and mix.</p><div class="foot"><span class="chip3 card">card &middot; 3.8 KB</span></div></article>
+        <article><div class="no meta mono">BBDC</div><h3>BBD Chorus</h3><p>Bucket-brigade stereo chorus: Mode I or II, mix, width and tone.</p><div class="foot"><span class="chip3 in">built in</span></div></article>
+        <article><div class="no meta mono">ECHO</div><h3>Echo</h3><p>Dub-style echo in time with the song: 1/32 to 1/2, dotted and triplet, ping-pong and duck.</p><div class="foot"><span class="chip3 card">card &middot; 5.2 KB</span></div></article>
+        <article><div class="no meta mono">TAPE</div><h3>Tape</h3><p>Drive, head-loss high cut, wow, flutter and mix.</p><div class="foot"><span class="chip3 in">built in</span></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Synth inserts -->
+  <section id="inserts" aria-labelledby="ins-h">
+    <div class="wrap">
+      <p class="label"><b>02</b> Synth inserts</p>
+      <div class="shead">
+        <h2 id="ins-h">On each synth slot.</h2>
+        <p>Each of the three synth slots runs one effect of its own, after the synth and before the slot&rsquo;s
+        level, pan and sends. Hold <kbd>Shift</kbd> and press <kbd>Instrument Params</kbd>: <kbd>F1</kbd> picks the
+        effect, <kbd>F2</kbd>&ndash;<kbd>F7</kbd> its settings. The first setting starts with <b>Off</b>, which keeps
+        the settings and costs no processor time. All eleven are built in and play without the card.</p>
+      </div>
+      <div class="fx3 ins">
+        <article><div class="no meta mono">DRIV</div><h3>Drive</h3><p>Soft, hard, folded or uneven clipping for one synth.</p><p class="set mono">Type (Soft, Hard, Fold, Asym) &middot; Drive &middot; Tone &middot; Mix</p></article>
+        <article><div class="no meta mono">BBDC</div><h3>Chorus</h3><p>Bucket-brigade chorus: I is slow and gentle, II faster and deeper, I+II both.</p><p class="set mono">Mode (I, II, I+II) &middot; Mix &middot; Width &middot; Tone</p></article>
+        <article><div class="no meta mono">PHAS</div><h3>Phaser</h3><p>Classic is a warm 4-stage sweep; 80s a deeper 8-stage phaser with a wide stereo spread.</p><p class="set mono">Mode (Classic, 80s) &middot; Rate &middot; Depth &middot; Feedback &middot; Spread &middot; Mix</p></article>
+        <article><div class="no meta mono">TREM</div><h3>Tremolo</h3><p>The level, the pan position or both, moved by a sine, triangle or square wave.</p><p class="set mono">Mode (Level, Pan, Both) &middot; Rate 0.1&ndash;20&nbsp;Hz &middot; Depth &middot; Shape</p></article>
+        <article><div class="no meta mono">CRSH</div><h3>Bitcrush</h3><p>Fewer bits and a lower sample rate, from a little grit down to 4 bits.</p><p class="set mono">Shape (Hard, Soft) &middot; Crush &middot; Down &middot; Mix</p></article>
+        <article>
+          <div class="no meta mono">OVDR</div><h3>Overdrive</h3>
+          <p>Only the highs go into a soft, slightly uneven clip; the lows stay clean, so a bass keeps its weight. Voice sets where the clean lows end.</p>
+          <p class="set mono">Voice (Tight, Full, Fat) &middot; Drive 0&ndash;36&nbsp;dB &middot; Tone &middot; Level &middot; Mix</p>
+          <details class="listen"><summary>Listen</summary>
+            <figure><figcaption>Dry</figcaption><audio controls preload="none" src="assets/audio/od-riff-dry.mp3"></audio></figure>
+            <figure><figcaption>Voice Full, Drive 40, Tone 60</figcaption><audio controls preload="none" src="assets/audio/overdrive-full.mp3"></audio></figure>
+          </details>
+        </article>
+        <article>
+          <div class="no meta mono">DIST</div><h3>Distortion</h3>
+          <p>The lows are cut before a hard clip, then Tone goes from dark to bright. Scoop has a hollow dip in the mids, Lead is tighter and more focused.</p>
+          <p class="set mono">Type (Crunch, Scoop, Lead) &middot; Drive 6&ndash;48&nbsp;dB &middot; Tone &middot; Level &middot; Mix</p>
+          <details class="listen"><summary>Listen</summary>
+            <figure><figcaption>Dry</figcaption><audio controls preload="none" src="assets/audio/od-riff-dry.mp3"></audio></figure>
+            <figure><figcaption>Crunch, Drive 50, Tone 50</figcaption><audio controls preload="none" src="assets/audio/distortion-crunch.mp3"></audio></figure>
+            <figure><figcaption>Scoop, Drive 50, Tone 50</figcaption><audio controls preload="none" src="assets/audio/distortion-scoop.mp3"></audio></figure>
+            <figure><figcaption>Lead, Drive 50, Tone 50</figcaption><audio controls preload="none" src="assets/audio/distortion-lead.mp3"></audio></figure>
+          </details>
+        </article>
+        <article>
+          <div class="no meta mono">FILT</div><h3>Filter</h3>
+          <p>A resonant low-, band- or high-pass filter whose cutoff moves: with an LFO, or with the slot&rsquo;s own level, so every note opens or closes it (an auto-wah).</p>
+          <p class="set mono">Type (LP, BP, HP) &middot; Cutoff 40&nbsp;Hz&ndash;16&nbsp;kHz &middot; Reso &middot; Mod (LFO, Env Up, Env Dn) &middot; Rate &middot; Depth</p>
+          <details class="listen"><summary>Listen</summary>
+            <figure><figcaption>Dry</figcaption><audio controls preload="none" src="assets/audio/riff-dry.mp3"></audio></figure>
+            <figure><figcaption>LP, LFO: Cutoff 45, Reso 70, Rate 45, Depth 70</figcaption><audio controls preload="none" src="assets/audio/filter-lp-lfo.mp3"></audio></figure>
+            <figure><figcaption>BP auto-wah, Env Up: Cutoff 25, Reso 75, Rate 30, Depth 85</figcaption><audio controls preload="none" src="assets/audio/filter-bp-env.mp3"></audio></figure>
+            <figure><figcaption>Drums, dry</figcaption><audio controls preload="none" src="assets/audio/drums-dry.mp3"></audio></figure>
+            <figure><figcaption>Drums, HP, Env Dn: Cutoff 40, Reso 50, Rate 40, Depth 60</figcaption><audio controls preload="none" src="assets/audio/filter-hp-drums.mp3"></audio></figure>
+          </details>
+        </article>
+        <article>
+          <div class="no meta mono">COMP</div><h3>Compressor</h3>
+          <p>Evens out the slot&rsquo;s level. Clean is plain, Punch lets the start of each note through before it acts, Glue reacts more slowly and gently.</p>
+          <p class="set mono">Mode (Clean, Punch, Glue) &middot; Thresh 0 to &minus;48&nbsp;dB &middot; Ratio 1&ndash;20 &middot; Attack &middot; Release &middot; Makeup</p>
+          <details class="listen"><summary>Listen</summary>
+            <figure><figcaption>Drums, dry</figcaption><audio controls preload="none" src="assets/audio/drums-dry.mp3"></audio></figure>
+            <figure><figcaption>Punch: Thresh 60, Ratio 70, Attack 55, Release 35, Makeup 35</figcaption><audio controls preload="none" src="assets/audio/compressor-punch.mp3"></audio></figure>
+          </details>
+        </article>
+        <article>
+          <div class="no meta mono">RING</div><h3>Ring Mod</h3>
+          <p>Multiplies the sound by a second wave: metallic, bell-like tones, or a fast wobble at a low frequency. AM keeps more of the original note.</p>
+          <p class="set mono">Wave (Sine, Tri, Square) &middot; Freq 2&nbsp;Hz&ndash;4.1&nbsp;kHz &middot; Spread &middot; AM &middot; Mix</p>
+          <details class="listen"><summary>Listen</summary>
+            <figure><figcaption>Dry</figcaption><audio controls preload="none" src="assets/audio/riff-dry.mp3"></audio></figure>
+            <figure><figcaption>Sine: Freq 62, Spread 30, AM 0, Mix 80</figcaption><audio controls preload="none" src="assets/audio/ringmod-sine.mp3"></audio></figure>
+          </details>
+        </article>
+        <article>
+          <div class="no meta mono">FOLD</div><h3>Wavefold</h3>
+          <p>Loud parts of the wave fold back on themselves instead of clipping, adding bright, hollow harmonics. Bias adds even harmonics.</p>
+          <p class="set mono">Shape (Tri, Sine) &middot; Fold 1&ndash;16&times; &middot; Bias &middot; Tone &middot; Level &middot; Mix</p>
+          <details class="listen"><summary>Listen</summary>
+            <figure><figcaption>Dry</figcaption><audio controls preload="none" src="assets/audio/riff-dry.mp3"></audio></figure>
+            <figure><figcaption>Tri: Fold 60, Bias 20, Tone 70, Level 35</figcaption><audio controls preload="none" src="assets/audio/wavefold-tri.mp3"></audio></figure>
+          </details>
+        </article>
+        <article class="more"><div class="no meta mono">*</div><h3>Also offline</h3><p>All eleven are in the Sample Editor too, to print an effect onto a sample.</p><p><a href="#editor">In the Sample Editor</a></p></article>
+      </div>
+      <p class="note">The sound examples were rendered on a computer with the same effect code the firmware runs, at
+      the settings shown: a saw and square riff and a drum loop, each 4.5&nbsp;s. No gain was changed after the
+      effects, so the drive effects play louder than the dry clips.</p>
+    </div>
+  </section>
+
+  <!-- Sample Editor -->
+  <section id="editor" aria-labelledby="ed-h">
+    <div class="wrap">
+      <p class="label"><b>03</b> Sample Editor</p>
+      <div class="shead">
+        <h2 id="ed-h">Print it onto a sample.</h2>
+        <p>The Sample Editor&rsquo;s effect list goes on after its 17 effects (Normalizer to Fade Out) with the
+        eleven synth inserts, each with a <b>*</b> in front: *Drive, *Chorus, *Phaser, *Tremolo, *Bitcrush, *Overdrv,
+        *Distort, *Filter, *Compress, *RingMod, *Wavefold.</p>
+      </div>
+      <div class="ed3">
+        <div><h3>Select</h3><p>Mark a selection and pick the effect. Select opens its settings, the same ones as on the
+        Synth Insert page, without Off.</p></div>
+        <div><h3>Preview</h3><p>Plays the selection through the effect. On the list itself the pads play the selection
+        as it is.</p></div>
+        <div><h3>Apply</h3><p>Writes the processed sound into the selection. Undo takes it back.</p></div>
+      </div>
+      <ul class="facts">
+        <li>The selection keeps its length, so a tail (a filter or chorus dying away) stops at its end. Leave some
+        silence after the sound if you want the tail.</li>
+        <li>On a mono sample the effect&rsquo;s two sides are mixed, so stereo movement (Tremolo Pan, Ring Mod
+        Spread) is weaker.</li>
+        <li>The settings start at their defaults each time you open the Sample Editor.</li>
+        <li>The effects that work only on the whole mix (Tape, LoFi, the card Chorus and Echo) are not in the list.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Get it -->
+  <section id="get" aria-labelledby="get-h">
+    <div class="wrap">
+      <p class="label"><b>04</b> Get it</p>
+      <div class="shead">
+        <h2 id="get-h">In preview&nbsp;5.</h2>
+        <p>The eleven inserts and the Sample Editor effects are in the Full image of 3.0.0 preview&nbsp;5. The four
+        flavour images are still the first preview&rsquo;s. Every setting is described in the
+        <a href="https://github.com/opentracker-fw/opentracker-fw.github.io/releases/download/v3.0.0-preview5/OpenTracker-3.0.0-Manual.pdf">manual (PDF)</a>.</p>
+      </div>
+      <p><a class="btn primary" href="index.html#download">Download 3.0 preview 5</a></p>
+    </div>
+  </section>
+
+</main>
+
+<!-- GEN:footer -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand"><svg class="logo" width="26" height="26" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><rect x="0" y="0" width="11" height="11" rx="2" class="l1"/><rect x="15" y="0" width="11" height="11" rx="2" class="l0"/><rect x="0" y="15" width="11" height="11" rx="2" class="l0"/><rect x="15" y="15" width="11" height="11" rx="2" class="l1"/></svg><span>OpenTracker</span></div>
+      <div>
+        <h2>Help</h2>
+        <ul>
+          <li><a href="https://github.com/opentracker-fw/opentracker-fw.github.io/issues">Report a bug or ask a question</a></li>
+          <li><a href="index.html#install">How to install</a></li>
+          <li><a href="https://github.com/opentracker-fw/opentracker-fw.github.io/releases/download/v3.0.0-preview5/OpenTracker-3.0.0-Manual.pdf">3.0 manual (PDF)</a></li>
+          <li><a href="downloads.html">All releases and checksums</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Site</h2>
+        <ul>
+          <li><a href="2x.html">2.x stable</a></li>
+          <li><a href="images.html">3.0 flavours</a></li>
+          <li><a href="modules.html">Modules: synths and effects</a></li>
+          <li><a href="effects.html">Effects and sound examples</a></li>
+          <li><a href="https://github.com/opentracker-fw/opentracker-fw.github.io">Site source</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="disclaimer">OpenTracker is a community project. It is not affiliated with, endorsed by or supported by
+    Polyend. &ldquo;Polyend&rdquo; and &ldquo;Tracker&rdquo; are names of their owner, used here only to say which
+    hardware this firmware runs on.</p>
+  </div>
+</footer>
+<!-- /GEN:footer -->
+
+<script>
+document.addEventListener("play", function (e) {
+  document.querySelectorAll("audio").forEach(function (a) { if (a !== e.target) a.pause(); });
+}, true);
+</script>
+</body>
+</html>

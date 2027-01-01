@@ -40,14 +40,14 @@ PREV_STABLE_TAG = "v2.2.6"
 STABLE_NEWS = ("<strong>synth presets and the Z FX</strong>, a new sample filter, faster opening of projects with "
                "long streamed instruments, Play / Stop in the file browsers and fewer CPU overloads on heavy synth steps "
                "(2.2.7 and 2.2.8).")
-PREVIEW_VERSION = "3.0.0 preview 4"
+PREVIEW_VERSION = "3.0.0 preview 5"
 FW_REPO = f"https://github.com/{ORG}/opentracker"
-PREVIEW_TAG = "v3.0.0-preview4"
+PREVIEW_TAG = "v3.0.0-preview5"
 # The previous preview keeps its section on downloads.html.
-PREV_PREVIEW_TAG = "v3.0.0-preview3"
+PREV_PREVIEW_TAG = "v3.0.0-preview4"
 # Older previews that keep their sections too (generated file tables and notes), newest first.
-OLDER_PREVIEW_TAGS = ("v3.0.0-preview2",)
-# The four flavour images stay on the first preview's release (previews 2 to 4 are the Full image only).
+OLDER_PREVIEW_TAGS = ("v3.0.0-preview3", "v3.0.0-preview2")
+# The four flavour images stay on the first preview's release (previews 2 to 5 are the Full image only).
 FLAVOUR_TAG = "v3.0.0-preview"
 FLAVOUR_VERSION = "3.0.0 preview"
 
@@ -235,6 +235,21 @@ MODULES = {
                       "square with soft edges)."),
     "CRSH": dict(name="Bitcrush", kind="effect", repo="fx", folder="modules/bitcrush", patches=None,
                  desc="Synth insert: hard or soft clip, crush from 16 down to 4 bits, sample-rate reduction (hold 1-32) and mix."),
+    # builtin=True with full=True: built into the Full image (no card file).
+    "ODST": dict(name="Overdrive and Distortion", kind="effect", repo="fx", folder="modules/overdrive", patches=None,
+                 full=True, builtin=True,
+                 desc="Two synth inserts. Overdrive: the highs into a soft clip, the lows clean (Tight, Full, Fat). "
+                      "Distortion: the lows cut before a hard clip (Crunch, Scoop, Lead). Drive, tone, level and mix."),
+    "FILT": dict(name="Filter", kind="effect", repo="fx", folder="modules/filter", patches=None, full=True, builtin=True,
+                 desc="Synth insert: a resonant low-, band- or high-pass filter, cutoff 40 Hz-16 kHz, moved by an LFO or by "
+                      "the slot's own level (an auto-wah)."),
+    "COMP": dict(name="Compressor", kind="effect", repo="fx", folder="modules/compressor", patches=None, full=True,
+                 builtin=True,
+                 desc="Synth insert: Clean, Punch or Glue, threshold, ratio 1-20, attack, release and make-up gain."),
+    "RING": dict(name="Ring Mod and Wavefold", kind="effect", repo="fx", folder="modules/ringfold", patches=None,
+                 full=True, builtin=True,
+                 desc="Two synth inserts. Ring Mod: the sound times a sine, triangle or square wave (2 Hz-4.1 kHz), with "
+                      "stereo spread and AM. Wavefold: loud parts of the wave fold back, with bias, tone, level and mix."),
 }
 
 ASSET_DESC = {
@@ -251,6 +266,14 @@ ASSET_DESC = {
 }
 # Descriptions that differ in a later preview (the older releases keep the ones above).
 ASSET_DESC_BY_TAG = {
+    "v3.0.0-preview5": {
+        "PolyendTrackerOTv300.ptf": "Full image: every synth, five built in and thirteen from the card, and eleven synth inserts",
+        "Modules-3.0.0.zip": "Card synths and card effects for the Full image (thirteen synths, three effects) and 6-Type's "
+                             "licence files: copy its Modules folder to the card",
+        "Patches-3.0.0.zip": "Patches for the Full image: 273 patches for all eighteen synths",
+        "OpenTracker-3.0.0-Manual.pdf": "User manual for 3.0: what changed since 2.x, the Full image, its card synths, "
+                                        "the synth inserts and the inserts in the Sample Editor",
+    },
     "v3.0.0-preview4": {
         "PolyendTrackerOTv300.ptf": "Full image: every synth, five built in and thirteen from the card",
         "Modules-3.0.0.zip": "Card synths and card effects for the Full image (thirteen synths, three effects) and 6-Type's "
@@ -369,7 +392,8 @@ def module_cards(images, kind):
             f'<li><a href="images.html#get-{i["profile"]}"><span class="key small" aria-hidden="true">{i["variant"]}</span> {esc(i["name"])}</a></li>'
             for i in ims)
         if m.get("full"):
-            chips += '<li><a href="index.html#download"><span class="key small" aria-hidden="true">v</span> Full (card)</a></li>'
+            where = "built in" if m.get("builtin") else "card"
+            chips += f'<li><a href="index.html#download"><span class="key small" aria-hidden="true">v</span> Full ({where})</a></li>'
         if m["patches"] is None:
             patches = "none (an effect)"
         elif m["patches"] == 0:
@@ -697,7 +721,7 @@ LOGO = ('<svg class="logo" width="26" height="26" viewBox="0 0 26 26" aria-hidde
 
 def header(page):
     items = [("2x.html", "2.x"), ("images.html", "Flavours"),
-             ("modules.html", "Synths &amp; effects"), ("downloads.html", "Downloads")]
+             ("modules.html", "Modules"), ("effects.html", "Effects"), ("downloads.html", "Downloads")]
     nav = "".join(
         f'<li><a href="{href}"{" aria-current=\"page\"" if href == page else ""}>{label}</a></li>'
         for href, label in items)
@@ -738,7 +762,8 @@ FOOTER = f'''<footer class="site-foot">
         <ul>
           <li><a href="2x.html">2.x stable</a></li>
           <li><a href="images.html">3.0 flavours</a></li>
-          <li><a href="modules.html">Synths &amp; effects</a></li>
+          <li><a href="modules.html">Modules: synths and effects</a></li>
+          <li><a href="effects.html">Effects and sound examples</a></li>
           <li><a href="https://github.com/{ORG}/{SITE_REPO}">Site source</a></li>
         </ul>
       </div>
@@ -880,7 +905,7 @@ def main():
         "stable-manual": stable_manual(sizes),
         "footer": FOOTER,
     }
-    for page in ("index.html", "2x.html", "images.html", "modules.html", "downloads.html", "404.html"):
+    for page in ("index.html", "2x.html", "images.html", "modules.html", "effects.html", "downloads.html", "404.html"):
         p = os.path.join(root, page)
         with open(p) as f:
             text = f.read()

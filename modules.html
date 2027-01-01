@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Synths and effects: OpenTracker</title>
+<title>Modules: OpenTracker</title>
 <meta name="description" content="The synth and effect modules of OpenTracker 3.0: what each one does, which images include it and where its source is.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#0e0e10" media="(prefers-color-scheme: dark)">
@@ -20,7 +20,7 @@
 <header class="site-head">
   <div class="wrap head-in">
     <a class="brand" href="index.html" aria-label="OpenTracker home"><svg class="logo" width="26" height="26" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><rect x="0" y="0" width="11" height="11" rx="2" class="l1"/><rect x="15" y="0" width="11" height="11" rx="2" class="l0"/><rect x="0" y="15" width="11" height="11" rx="2" class="l0"/><rect x="15" y="15" width="11" height="11" rx="2" class="l1"/></svg><span>OpenTracker</span></a>
-    <nav class="nav" aria-label="Main"><ul><li><a href="2x.html">2.x</a></li><li><a href="images.html">Flavours</a></li><li><a href="modules.html" aria-current="page">Synths &amp; effects</a></li><li><a href="downloads.html">Downloads</a></li></ul></nav>
+    <nav class="nav" aria-label="Main"><ul><li><a href="2x.html">2.x</a></li><li><a href="images.html">Flavours</a></li><li><a href="modules.html" aria-current="page">Modules</a></li><li><a href="effects.html">Effects</a></li><li><a href="downloads.html">Downloads</a></li></ul></nav>
   </div>
 </header>
 <!-- /GEN:header -->
@@ -29,12 +29,12 @@
   <div class="wrap">
     <header class="page-head">
     <p class="eyebrow">3.0 modules</p>
-    <h1>Synths &amp; effects</h1>
+    <h1>Modules</h1>
     <p class="lead">In OpenTracker 3, every synth engine and every master effect is a module. Each
     <a href="images.html">image</a> compiles in a set of them. The sounds are our own design. Synths live in
     <code>opentracker-synths</code>, effects in <code>opentracker-fx</code>.</p>
-    <p class="lead">The <a href="index.html">Full image</a> (3.0.0 preview 4) has every module below: ACD, FAT,
-    VAP, PERC, WTFM and the effects Dirt, BBD Chorus, Tape, Phaser, Tremolo and Bitcrush are built in; the other thirteen
+    <p class="lead">The <a href="index.html">Full image</a> (3.0.0 preview 5) has every module below: ACD, FAT,
+    VAP, PERC, WTFM and the effects Dirt, BBD Chorus, Tape, Phaser, Tremolo, Bitcrush, Overdrive and Distortion, Filter, Compressor, and Ring Mod and Wavefold are built in; the other thirteen
     synths and Chorus, LoFi and Echo load from the card. The images listed on each card are the four flavours of the
     first preview; 1-Type, V-Type and 6-Type are on the Full image only, from the card.</p>
     <p class="meta">Patch counts are the patches in the first 3.0.0 preview's flavour packs; the Full image's
@@ -212,7 +212,7 @@
     </div>
 
     <h2 id="effects">Effects</h2>
-    <p>Effects run on the whole mix, in the FX bank next to the Master screen (<kbd>Shift</kbd> + <kbd>Master</kbd>). They start Off.</p>
+    <p>Master effects run on the whole mix, in the FX bank next to the Master screen (<kbd>Shift</kbd> + <kbd>Master</kbd>). They start Off. Synth inserts run on one synth slot (<kbd>Shift</kbd> + Instrument Params). What each effect does, with sound examples, is on <a href="effects.html">Effects</a>.</p>
     <div class="grid">
 <!-- GEN:effect-cards -->
 <article class="panel module" id="mod-tape">
@@ -296,6 +296,42 @@
     <dt>Patches</dt><dd>none (an effect)</dd>
   </dl>
 </article>
+<article class="panel module" id="mod-odst">
+  <div class="card-head"><h3>Overdrive and Distortion</h3><span class="tag fx">effect</span></div>
+  <div class="sub">module id ODST</div>
+  <p>Two synth inserts. Overdrive: the highs into a soft clip, the lows clean (Tight, Full, Fat). Distortion: the lows cut before a hard clip (Crunch, Scoop, Lead). Drive, tone, level and mix.</p>
+  <dl class="meta">
+    <dt>Images</dt><dd><ul class="chips"><li><a href="index.html#download"><span class="key small" aria-hidden="true">v</span> Full (built in)</a></li></ul></dd>
+    <dt>Patches</dt><dd>none (an effect)</dd>
+  </dl>
+</article>
+<article class="panel module" id="mod-filt">
+  <div class="card-head"><h3>Filter</h3><span class="tag fx">effect</span></div>
+  <div class="sub">module id FILT</div>
+  <p>Synth insert: a resonant low-, band- or high-pass filter, cutoff 40 Hz-16 kHz, moved by an LFO or by the slot&#x27;s own level (an auto-wah).</p>
+  <dl class="meta">
+    <dt>Images</dt><dd><ul class="chips"><li><a href="index.html#download"><span class="key small" aria-hidden="true">v</span> Full (built in)</a></li></ul></dd>
+    <dt>Patches</dt><dd>none (an effect)</dd>
+  </dl>
+</article>
+<article class="panel module" id="mod-comp">
+  <div class="card-head"><h3>Compressor</h3><span class="tag fx">effect</span></div>
+  <div class="sub">module id COMP</div>
+  <p>Synth insert: Clean, Punch or Glue, threshold, ratio 1-20, attack, release and make-up gain.</p>
+  <dl class="meta">
+    <dt>Images</dt><dd><ul class="chips"><li><a href="index.html#download"><span class="key small" aria-hidden="true">v</span> Full (built in)</a></li></ul></dd>
+    <dt>Patches</dt><dd>none (an effect)</dd>
+  </dl>
+</article>
+<article class="panel module" id="mod-ring">
+  <div class="card-head"><h3>Ring Mod and Wavefold</h3><span class="tag fx">effect</span></div>
+  <div class="sub">module id RING</div>
+  <p>Two synth inserts. Ring Mod: the sound times a sine, triangle or square wave (2 Hz-4.1 kHz), with stereo spread and AM. Wavefold: loud parts of the wave fold back, with bias, tone, level and mix.</p>
+  <dl class="meta">
+    <dt>Images</dt><dd><ul class="chips"><li><a href="index.html#download"><span class="key small" aria-hidden="true">v</span> Full (built in)</a></li></ul></dd>
+    <dt>Patches</dt><dd>none (an effect)</dd>
+  </dl>
+</article>
 <!-- /GEN:effect-cards -->
     </div>
   </div>
@@ -311,7 +347,7 @@
         <ul>
           <li><a href="https://github.com/opentracker-fw/opentracker-fw.github.io/issues">Report a bug or ask a question</a></li>
           <li><a href="index.html#install">How to install</a></li>
-          <li><a href="https://github.com/opentracker-fw/opentracker-fw.github.io/releases/download/v3.0.0-preview4/OpenTracker-3.0.0-Manual.pdf">3.0 manual (PDF)</a></li>
+          <li><a href="https://github.com/opentracker-fw/opentracker-fw.github.io/releases/download/v3.0.0-preview5/OpenTracker-3.0.0-Manual.pdf">3.0 manual (PDF)</a></li>
           <li><a href="downloads.html">All releases and checksums</a></li>
         </ul>
       </div>
@@ -320,7 +356,8 @@
         <ul>
           <li><a href="2x.html">2.x stable</a></li>
           <li><a href="images.html">3.0 flavours</a></li>
-          <li><a href="modules.html">Synths &amp; effects</a></li>
+          <li><a href="modules.html">Modules: synths and effects</a></li>
+          <li><a href="effects.html">Effects and sound examples</a></li>
           <li><a href="https://github.com/opentracker-fw/opentracker-fw.github.io">Site source</a></li>
         </ul>
       </div>
